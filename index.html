@@ -62,10 +62,11 @@
         <div class="page-heading"><div><p class="eyebrow">VISÃO GERAL</p><h1>Dashboard</h1><p class="muted">Acompanhe os indicadores de refugo do setor PET.</p></div></div>
         <section class="panel timeline-panel">
           <div class="panel-heading"><div><h2>Período analisado</h2><p class="muted">Selecione o intervalo para atualizar os indicadores.</p></div>
-            <select id="timelineScale" aria-label="Escala da linha do tempo"><option value="days">Dias</option><option value="months">Meses</option><option value="quarters">Trimestres</option><option value="years">Anos</option></select>
+            <select id="timelineScale" aria-label="Escala da linha do tempo"><option value="days">Dias</option><option value="weeks">Semanas</option><option value="months">Meses</option><option value="quarters">Trimestres</option><option value="years">Anos</option></select>
           </div>
-          <div class="date-range"><label>De<input id="dateFrom" type="date"></label><label>Até<input id="dateTo" type="date"></label><button id="applyDates" class="btn primary">Aplicar período</button><button id="clearDates" class="btn secondary">Últimos 30 dias</button></div>
-          <div id="timelineHint" class="muted tiny">A linha do tempo filtra todos os indicadores e gráficos do Dashboard.</div>
+          <div class="date-range"><label>De<input id="dateFrom" type="date"></label><label>Até<input id="dateTo" type="date"></label><button id="applyDates" class="btn primary">Aplicar período</button><button id="clearDates" class="btn secondary">Todo o período</button></div>
+          <div class="timeline-widget"><div class="timeline-widget-heading"><strong id="timelineSelection">Todo o período</strong><span id="timelineScaleCaption">Visualização por dias</span></div><div class="timeline-slider-wrap"><div class="timeline-slider-track"><span id="timelineFill"></span></div><input id="timelineStartRange" class="timeline-range timeline-range-start" type="range" min="0" max="0" value="0" aria-label="Início do período"><input id="timelineEndRange" class="timeline-range timeline-range-end" type="range" min="0" max="0" value="0" aria-label="Fim do período"></div><div id="timelineTicks" class="timeline-ticks"></div></div>
+          <div id="timelineHint" class="muted tiny">Arraste os marcadores para escolher o início e o fim do período. Os indicadores e gráficos serão atualizados automaticamente.</div>
         </section>
         <div class="kpi-grid">
           <article class="kpi"><span>Peso total de refugo</span><strong id="kpiWeight">0,000 kg</strong><small>No período selecionado</small></article>
